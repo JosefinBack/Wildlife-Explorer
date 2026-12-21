@@ -6,10 +6,18 @@ function AnimalCard(props) {
         <div className="animalCard">
 
             <h2>{props.name}</h2>
-            <p>{props.latinName}</p>
-            <p>{props.category}, {props.conservationStatusName}</p>
+
+            <div className="animalInfo">
+                <p>Scientific name: {props.latinName}</p>
+                <p>Category: {props.category}</p>
+                <p>Conservation Status: {props.conservationStatusName} ({props.conservationStatus}) </p>
+            </div>
 
             <img src={props.image} alt={props.name} />
+
+            <div className="animalDescription">
+                {props.description}
+            </div>
 
         </div>
     )

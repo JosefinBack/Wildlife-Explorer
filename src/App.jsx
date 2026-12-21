@@ -12,10 +12,11 @@ function App() {
   //skapa state
   const [animals, setAnimals] = useState([]);
 
+
   //Hämta information från api:erna
-  useEffect(function effectUse() {
-    getMoreAnimals();
-  }, [])
+  // useEffect(function effectUse() {
+  //   getMoreAnimals();
+  // }, [])
 
 
   async function getMoreAnimals() {
@@ -47,6 +48,8 @@ function App() {
               image={animal.image}
               category={animal.category}
               conservationStatusName={animal.conservationStatusName}
+              conservationStatus={animal.conservationStatus}
+              description={animal.description}
             />
           );
         })}
@@ -57,4 +60,4 @@ function App() {
     </div>
   );
 }
-export default App
+export default App;

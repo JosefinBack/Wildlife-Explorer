@@ -2,8 +2,6 @@
 
 //Sök efter svart noshörning, latinskt namn: Diceros bicornis
 
-
-
 async function getAnimal(searchText) {
 
     let baseURL = "https://api.inaturalist.org/v1/taxa";
@@ -25,6 +23,7 @@ async function getAnimal(searchText) {
 }
 
 
+
 async function getWikipedia(searchText) {
 
     let baseURL = "https://en.wikipedia.org/w/api.php";
@@ -32,11 +31,10 @@ async function getWikipedia(searchText) {
 
     let result = await fetch(fullURL);
     let resultCode = await result.json();
-    let animalInfo = resultCode.query.pages[0];
+    let animalInfo = resultCode.querypages[0];
 
     return animalInfo;
 }
-
 
 async function getAnimalData(searchText) {
 
@@ -63,4 +61,4 @@ async function getAnimalData(searchText) {
     return animalData;
 }
 
-getAnimalData("Diceros bicornis");
+//getAnimalData("Diceros bicornis");
