@@ -3,7 +3,9 @@
 import { useState, useEffect } from 'react';
 import { getAnimalData } from './services/api.js';
 import Header from './components/Header.jsx';
+import MenySection from './components/Meny.jsx';
 import AnimalCard from './components/AnimalCard.jsx';
+import AnimalsGrid from './components/ContentGrid.jsx';
 import animalNames from './data/animalNames.js';
 import './App.css'
 
@@ -38,6 +40,11 @@ function App() {
       <Header />
       <main>
         <h2>Välkommen till main</h2>
+
+        <MenySection />
+
+        <AnimalsGrid />
+
 
         {animals.map(function (animal) {
           return (
