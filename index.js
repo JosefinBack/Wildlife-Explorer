@@ -60,7 +60,6 @@ async function getAnimalData(searchText) {
         description: wikiInfo?.extract ?? "No description available."
     };
 
-    console.log(animalData);
     return animalData;
 }
 

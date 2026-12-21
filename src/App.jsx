@@ -4,26 +4,32 @@ import { useState, useEffect } from 'react';
 import { getAnimalData } from './services/api.js';
 import Header from './components/Header.jsx';
 import AnimalCard from './components/AnimalCard.jsx';
+import animalNames from './data/animalNames.js';
 import './App.css'
 
 function App() {
 
   //skapa state
-  const [animal, setAnimal] = useState(null);
+  const [animals, setAnimals] = useState([]);
 
   //Hämta information från api:erna
   useEffect(function effectUse() {
+    getMoreAnimals();
+  }, [])
 
-    async function loadAnimal() {
-      let data = await getAnimalData("Diceros bicornis");
-      setAnimal(data);
+
+  async function getMoreAnimals() {
+    let animalList = [];
+
+    for (let i = 0; i < animalNames.length; i++) {
+      let animalName = animalNames[i];
+      let data = await getAnimalData(animalName);
+      animalList.push(data);
     }
+    setAnimals(animalList);
+  }
 
-    loadAnimal();
-
-  }, []);
-
-  console.log(animal);
+  console.log(animals)
 
 
   return (
@@ -32,8 +38,19 @@ function App() {
       <main>
         <h2>Välkommen till main</h2>
 
+        {animals.map(function (animal) {
+          return (
+            <AnimalCard
+              key={animal.id}
+              name={animal.name}
+              latinName={animal.latinName}
+              image={animal.image}
+              category={animal.category}
+              conservationStatusName={animal.conservationStatusName}
+            />
+          );
+        })}
 
-        {animal && <AnimalCard name={animal.name} />}
 
 
       </main>
