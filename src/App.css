@@ -28,7 +28,7 @@ body {
 
 
 
-.gridMain {
+/* .gridMain {
   width: 800px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -36,8 +36,26 @@ body {
 
   border: 1px solid black;
   height: 100vh;
+} */
+
+.gridMain {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+
+    border: 1px solid black;
 }
 
+
+.gridAnimal {
+    border: 1px solid black;
+    padding: 20px;
+    text-align: center;
+}
 
 
 .MenySection {
@@ -71,4 +89,26 @@ body {
   display: flex;
   justify-content: space-between;
   padding: 15px 30px;
+}
+
+
+
+
+
+
+
+
+
+
+.testImageGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.testImageGrid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
 }

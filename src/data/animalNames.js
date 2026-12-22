@@ -182,7 +182,7 @@ const animalNames = [
         category: "Reptilia"
     },
 
-    // AMPHIBIANS (5)
+    // AMPHIBIANS (3)
     {
         name: "Axolotl",
         latinName: "Ambystoma mexicanum",
@@ -196,16 +196,6 @@ const animalNames = [
     {
         name: "Red-eyed Tree Frog",
         latinName: "Agalychnis callidryas",
-        category: "Amphibia"
-    },
-    {
-        name: "Japanese Giant Salamander",
-        latinName: "Andrias japonicus",
-        category: "Amphibia"
-    },
-    {
-        name: "African Bullfrog",
-        latinName: "Pyxicephalus adspersus",
         category: "Amphibia"
     }
 ];

@@ -1,0 +1,443 @@
+    WILDLIFE EXPLORER — IMAGE CREDITS
+    Verified against Wikimedia Commons on 22 December 2026.
+    38 images — complete catalog.
+
+    For CC BY-SA images, provide visible attribution and license links, indicate any changes, and license adaptations accordingly. Image modifications have not been verified; update this record if images are cropped or otherwise edited.
+
+    ----------------------------------------
+    Animal: Black Rhinoceros
+    Scientific name: Diceros bicornis
+    Filename: black-rhinoceros.jpg
+    Original title: BlackRhino-USFWS.jpg
+    Photographer: John and Karen Hollingsworth, U.S. Fish and Wildlife Service
+    License: Public Domain (PD-US)
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:BlackRhino-USFWS.jpg
+    License information: See source page.
+
+    ----------------------------------------
+    Animal: Red Panda
+    Scientific name: Ailurus fulgens
+    Filename: red-panda.jpg
+    Original title: Red Panda (24986761703).jpg
+    Photographer: Mathias Appel
+    License: CC0 1.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg
+    License URL: https://creativecommons.org/publicdomain/zero/1.0/
+
+    ----------------------------------------
+    Animal: African Savanna Elephant
+    Scientific name: Loxodonta africana
+    Filename: african-savanna-elephant.jpg
+    Original title: 178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg
+    Photographer: Giles Laurent
+    License: CC BY-SA 4.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg
+    License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+    ----------------------------------------
+    Animal: Lion
+    Scientific name: Panthera leo
+    Filename: lion.jpg
+    Original title: Family of lions during the mating season.jpg
+    Photographer: Byrdyak
+    License: CC BY-SA 4.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:Family_of_lions_during_the_mating_season.jpg
+    License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+    ----------------------------------------
+    Animal: Tiger
+    Scientific name: Panthera tigris
+    Filename: tiger.jpg
+    Original title: Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 11.jpg
+    Photographer: Tisha Mukherjee
+    License: CC BY-SA 4.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg
+    License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+    ----------------------------------------
+    Animal: Snow Leopard
+    Scientific name: Panthera uncia
+    Filename: snow-leopard.jpg
+    Original title: Irbis4.JPG
+    Photographer: Irbis1983
+    License: Public Domain (released worldwide by copyright holder)
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:Irbis4.JPG
+    License information: See source page.
+
+    ----------------------------------------
+    Animal: Cheetah
+    Scientific name: Acinonyx jubatus
+    Filename: cheetah.jpg
+    Original title: Hunting Cheetah.jpg
+    Photographer: Benh LIEU SONG
+    License: CC BY-SA 3.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:Hunting_Cheetah.jpg
+    License URL: https://creativecommons.org/licenses/by-sa/3.0/
+
+    ----------------------------------------
+    Animal: Jaguar
+    Scientific name: Panthera onca
+    Filename: jaguar.jpg
+    Original title: 015 Jaguar walking in Encontro das Águas State Park Photo by Giles Laurent.jpg
+    Photographer: Giles Laurent
+    License: CC BY-SA 4.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:015_Jaguar_walking_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg
+    License URL: https://creativecommons.org/licenses/by-sa/4.0/
+    Requested credit next to image: © Giles Laurent, gileslaurent.com, License CC BY-SA
+
+    ----------------------------------------
+    Animal: Polar Bear
+    Scientific name: Ursus maritimus
+    Filename: polar-bear.jpg
+    Original title: Polar bear near Sjuøyane with a typical gesture assessing the situation.jpg
+    Photographer: Andreas Weith
+    License: CC BY-SA 4.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:Polar_bear_near_Sju%C3%B8yane_with_a_typical_gesture_assessing_the_situation.jpg
+    License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+    ----------------------------------------
+    Animal: Giant Panda
+    Scientific name: Ailuropoda melanoleuca
+    Filename: giant-panda.jpg
+    Original title: Grosser Panda.JPG
+    Photographer: J. Patrick Fischer
+    License: CC BY-SA 3.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG
+    License URL: https://creativecommons.org/licenses/by-sa/3.0/
+
+    ----------------------------------------
+    Animal: Koala
+    Scientific name: Phascolarctos cinereus
+    Filename: koala.jpg
+    Original title: Koala and joey.jpg
+    Photographer: Benjamint444
+    License: CC BY-SA 3.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:Koala_and_joey.jpg
+    License URL: https://creativecommons.org/licenses/by-sa/3.0/
+
+    ----------------------------------------
+    Animal: Capybara
+    Scientific name: Hydrochoerus hydrochaeris
+    Filename: capybara.jpg
+    Original title: 073 Capybara mother and baby in Encontro das Águas State Park Photo by Giles Laurent.jpg
+    Photographer: Giles Laurent
+    License: CC BY-SA 4.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:073_Capybara_mother_and_baby_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg
+    License URL: https://creativecommons.org/licenses/by-sa/4.0/
+    Requested credit next to image: © Giles Laurent, gileslaurent.com, License CC BY-SA
+
+    ----------------------------------------
+    Animal: Meerkat
+    Scientific name: Suricata suricatta
+    Filename: meerkat.jpg
+    Original title: Suricatos (Suricata suricatta), parque nacional Makgadikgadi Pans, Botsuana, 2018-07-30, DD 26.jpg
+    Photographer: Diego Delso
+    License: CC BY-SA 4.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:Suricatos_%28Suricata_suricatta%29%2C_parque_nacional_Makgadikgadi_Pans%2C_Botsuana%2C_2018-07-30%2C_DD_26.jpg
+    License URL: https://creativecommons.org/licenses/by-sa/4.0/
+    Requested credit next to image: Diego Delso, delso.photo, License CC BY-SA
+
+    ----------------------------------------
+    Animal: Ring-tailed Lemur
+    Scientific name: Lemur catta
+    Filename: ring-tailed-lemur.jpg
+    Original title: ZSL London - Ring-tailed lemur (02).jpg
+    Photographer: Katie Chan
+    License: CC BY-SA 4.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:ZSL_London_-_Ring-tailed_lemur_%2802%29.jpg
+    License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+    ----------------------------------------
+    Animal: Fennec Fox
+    Scientific name: Vulpes zerda
+    Filename: fennec-fox.jpg
+    Original title: Fennec FOX - Valley of the Whales - Wadi al Hitan 4.jpg
+    Photographer: Khaled Mokhtar
+    License: CC BY-SA 4.0
+    Source: Wikimedia Commons
+    Source URL: https://commons.wikimedia.org/wiki/File:Fennec_FOX_-_Valley_of_the_Whales_-_Wadi_al_Hitan_4.jpg
+    License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+----------------------------------------
+Animal: Red Kangaroo
+Scientific name: Osphranter rufus
+Filename: red-kangaroo.jpg
+Original title: Red Kangaroos at Sturt National Park NSW.jpg
+Photographer: PotMart186
+License: CC BY-SA 4.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Red_Kangaroos_at_Sturt_National_Park_NSW.jpg
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+----------------------------------------
+Animal: Hippopotamus
+Scientific name: Hippopotamus amphibius
+Filename: hippopotamus.jpg
+Original title: Hipopótamo (Hippopotamus amphibius), parque nacional de Chobe, Botsuana, 2018-07-28, DD 82.jpg
+Photographer: Diego Delso
+License: CC BY-SA 4.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Hipop%C3%B3tamo_%28Hippopotamus_amphibius%29%2C_parque_nacional_de_Chobe%2C_Botsuana%2C_2018-07-28%2C_DD_82.jpg
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+Requested credit next to image: Diego Delso, delso.photo, License CC BY-SA
+
+----------------------------------------
+Animal: Bornean Orangutan
+Scientific name: Pongo pygmaeus
+Filename: bornean-orangutan.jpg
+Original title: Bornean orangutan (Pongo pygmaeus), Tanjung Putting National Park 01.jpg
+Photographer: Thomas Fuhrmann
+License: CC BY-SA 4.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Bornean_orangutan_%28Pongo_pygmaeus%29%2C_Tanjung_Putting_National_Park_01.jpg
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+----------------------------------------
+Animal: Plains Zebra
+Scientific name: Equus quagga
+Filename: plains-zebra.jpg
+Original title: Three Zebras.jpg
+Photographer: safaritravelplus
+License: CC0 1.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Three_Zebras.jpg
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Original source: https://www.safaritravelplus.com/images/wildlife/three-zebras/
+License review: Confirmed on 28 January 2019 by Leoboudv.
+
+----------------------------------------
+Animal: Okapi
+Scientific name: Okapia johnstoni
+Filename: okapi.jpg
+Original title: Saint-Aignan (Loir-et-Cher). Okapi.jpg
+Photographer: Daniel Jolivet
+License: CC BY 2.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Saint-Aignan_%28Loir-et-Cher%29._Okapi.jpg
+License URL: https://creativecommons.org/licenses/by/2.0/
+
+----------------------------------------
+Animal: Emperor Penguin
+Scientific name: Aptenodytes forsteri
+Filename: emperor-penguin.jpg
+Original title: 2007 Snow-Hill-Island Luyten-De-Hauwere-Emperor-Penguin-84.jpg
+Photographer: Denis Luyten
+License: Public Domain (PD-author)
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:2007_Snow-Hill-Island_Luyten-De-Hauwere-Emperor-Penguin-84.jpg
+License details: Released worldwide into the public domain by Denis and Chris Luyten-De Hauwere; see source page for terms.
+
+----------------------------------------
+Animal: Greater Flamingo
+Scientific name: Phoenicopterus roseus
+Filename: greater-flamingo.jpg
+Original title: Flamant rose Thyna009 (cropped).jpg
+Photographer: El Golli Mohamed
+License: CC0 1.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Flamant_rose_Thyna009_(cropped).jpg
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Notes: Source file is a cropped version.
+
+----------------------------------------
+Animal: Common Ostrich
+Scientific name: Struthio camelus
+Filename: common-ostrich.jpg
+Original title: Common Ostrich Struthio camelus immature or molting male at tourist farm, Curacao 8877.jpg
+Photographer: ImagePerson
+License: CC BY 4.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Common_Ostrich_Struthio_camelus_immature_or_molting_male_at_tourist_farm,_Curacao_8877.jpg
+License URL: https://creativecommons.org/licenses/by/4.0/
+Notes: Recommended download size: 1280 x 847 pixels. Actual modifications to be confirmed.
+
+----------------------------------------
+Animal: Secretarybird
+Scientific name: Sagittarius serpentarius
+Filename: secretarybird.jpg
+Original title: Serengeti National Park 04 - secretarybird - Sagittarius serpentarius.jpg
+Photographer: Thomas Fuhrmann
+License: CC BY-SA 4.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Serengeti_National_Park_04_-_secretarybird_-_Sagittarius_serpentarius.jpg
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+----------------------------------------
+Animal: Scarlet Macaw
+Scientific name: Ara macao
+Filename: scarlet-macaw.jpg
+Original title: Scarlet macaw (Ara macao cyanopterus) Copan.jpg
+Photographer: Charles J. Sharp
+License: CC BY-SA 4.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+Notes: Original file is 11.02 MB; recommended download size: 1280 x 853 pixels.
+
+----------------------------------------
+Animal: Snowy Owl
+Scientific name: Bubo scandiacus
+Filename: snowy-owl.jpg
+Original title: Snowy Owl (240866707).jpeg
+Photographer: Jongsun Lee
+License: CC BY 3.0
+Source: Wikimedia Commons (imported from 500px)
+Source URL: https://commons.wikimedia.org/wiki/File:Snowy_Owl_(240866707).jpeg
+License URL: https://creativecommons.org/licenses/by/3.0/
+Notes: Local filename uses .jpg instead of .jpeg.
+
+----------------------------------------
+Animal: Atlantic Puffin
+Scientific name: Fratercula arctica
+Filename: atlantic-puffin.jpg
+Original title: Papageitaucher Fratercula arctica.jpg
+Photographer: Richard Bartz
+License: CC BY-SA 3.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Papageitaucher_Fratercula_arctica.jpg
+License URL: https://creativecommons.org/licenses/by-sa/3.0/
+
+----------------------------------------
+Animal: Shoebill
+Scientific name: Balaeniceps rex
+Filename: shoebill.jpg
+Original title: Shoebill-6.jpg
+Photographer: Parkerman & Christie
+License: CC BY 2.0
+Source: Wikimedia Commons (imported from Flickr)
+Source URL: https://commons.wikimedia.org/wiki/File:Shoebill-6.jpg
+License URL: https://creativecommons.org/licenses/by/2.0/
+
+----------------------------------------
+Animal: Southern Cassowary
+Scientific name: Casuarius casuarius
+Filename: southern-cassowary.jpg
+Original title: Southern Cassowary 7071.jpg
+Photographer: Summerdrought
+License: CC BY-SA 4.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+----------------------------------------
+Animal: Toco Toucan
+Scientific name: Ramphastos toco
+Filename: toco-toucan.jpg
+Original title: 110 Toco toucan in Encontro das Águas State Park Photo by Giles Laurent.jpg
+Photographer: Giles Laurent
+License: CC BY-SA 4.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:110_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+Attribution requested next to image: © Giles Laurent, gileslaurent.com, License CC BY-SA
+Notes: Quality image. Any local modifications remain to be documented.
+
+----------------------------------------
+Animal: Komodo Dragon
+Scientific name: Varanus komodoensis
+Filename: komodo-dragon.jpg
+Original title: Komodo dragon (Varanus komodoensis) 4.jpg
+Photographer: Charles J. Sharp
+License: CC BY-SA 4.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis)_4.jpg
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+Notes: Quality image. Any local modifications remain to be documented.
+
+----------------------------------------
+Animal: Green Sea Turtle
+Scientific name: Chelonia mydas
+Filename: green-sea-turtle.jpg
+Original title: Total internal reflection of Chelonia mydas.jpg
+Photographer: Brocken Inaglory
+License: CC BY-SA 4.0 (selected from available licenses)
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Total_internal_reflection_of_Chelonia_mydas.jpg
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+Notes: Featured picture; Picture of the Year 2008 finalist. Any local modifications remain to be documented.
+
+----------------------------------------
+Animal: Saltwater Crocodile
+Scientific name: Crocodylus porosus
+Filename: saltwater-crocodile.jpg
+Original title: Saltwater Crocodile (Crocodylus porosus) (10106331165).jpg
+Photographer: Bernard DUPONT
+License: CC BY-SA 2.0
+Source: Wikimedia Commons (imported from Flickr)
+Source URL: https://commons.wikimedia.org/wiki/File:Saltwater_Crocodile_(Crocodylus_porosus)_(10106331165).jpg
+License URL: https://creativecommons.org/licenses/by-sa/2.0/
+Notes: Flickr license reviewed on 6 June 2015. Any local modifications remain to be documented.
+
+----------------------------------------
+Animal: Panther Chameleon
+Scientific name: Furcifer pardalis
+Filename: panther-chameleon.jpg
+Original title: Panther chameleon (Furcifer pardalis) male Nosy Be.jpg
+Photographer: Charles J. Sharp
+License: CC BY-SA 4.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+Notes: Featured picture; Quality image; Valued image. Any local modifications remain to be documented.
+
+----------------------------------------
+Animal: Aldabra Giant Tortoise
+Scientific name: Aldabrachelys gigantea
+Filename: aldabra-giant-tortoise.jpg
+Original title: Aldabra giant tortoise (Aldabrachelys gigantea) - Alibel Tortoise Park - Mahe - Seychelles - 06.jpg
+Photographer: Norbert Nagel
+License: CC BY-SA 4.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Aldabra_giant_tortoise_%28Aldabrachelys_gigantea%29_-_Alibel_Tortoise_Park_-_Mahe_-_Seychelles_-_06.jpg
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+Notes: Any local modifications remain to be documented.
+
+----------------------------------------
+Animal: Axolotl
+Scientific name: Ambystoma mexicanum
+Filename: axolotl.jpg
+Original title: Axolotl ambystoma mexicanum anfibio ASAG.jpg
+Photographer: Amandasofiarana
+License: CC BY-SA 4.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Axolotl_ambystoma_mexicanum_anfibio_ASAG.jpg
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+Notes: Any local modifications remain to be documented.
+
+----------------------------------------
+Animal: Golden Poison Frog
+Scientific name: Phyllobates terribilis
+Filename: golden-poison-frog.jpg
+Original title: Golden Poison dart frog Phyllobates terribilis.jpg
+Photographer: Brian Gratwicke
+License: CC BY 2.0
+Source: Wikimedia Commons (imported from Flickr)
+Source URL: https://commons.wikimedia.org/wiki/File:Golden_Poison_dart_frog_Phyllobates_terribilis.jpg
+License URL: https://creativecommons.org/licenses/by/2.0/
+Notes: Flickr license reviewed on 20 April 2011. Any local modifications remain to be documented.
+
+----------------------------------------
+Animal: Red-eyed Tree Frog
+Scientific name: Agalychnis callidryas
+Filename: red-eyed-tree-frog.jpg
+Original title: Red-eyed tree frog in Costa Rica 01.jpg
+Photographer: Bernard Gagnon
+License: CC0 1.0
+Source: Wikimedia Commons
+Source URL: https://commons.wikimedia.org/wiki/File:Red-eyed_tree_frog_in_Costa_Rica_01.jpg
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Notes: Quality image. Attribution not required under CC0. Any local modifications remain to be documented.

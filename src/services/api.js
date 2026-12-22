@@ -82,3 +82,22 @@ export async function getAnimalData(searchText) {
 
     return animalData;
 }
+
+
+export async function getAnimalPhotos(searchText) {
+    let animal = await getAnimal(searchText);
+
+    let baseURL = "https://api.inaturalist.org/v1/observations";
+
+    let fullURL = `${baseURL}?taxon_id=${animal.id}&photos=true&photo_license=cc0,cc-by,cc-by-sa&quality_grade=research&per_page=10`;
+
+    let result = await fetch(fullURL);
+
+    if (!result.ok) {
+        throw new Error("Failed to fetch animal photos");
+    }
+
+    let resultCode = await result.json();
+
+    return resultCode.results;
+}
