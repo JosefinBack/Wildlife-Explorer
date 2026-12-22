@@ -63,6 +63,7 @@ button, input {
   text-align: center;
   display: flex;
   flex-direction: column;
+  cursor: pointer;
 }
 
 .gridAnimal img {

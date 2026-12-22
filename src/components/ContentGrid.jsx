@@ -16,7 +16,11 @@ function AnimalsGrid(props) {
                 let imagePath = `${import.meta.env.BASE_URL}images/${imageName}.jpg`;
 
                 return (
-                    <div className="gridAnimal" key={animal.latinName}>
+                    <div className="gridAnimal" key={animal.latinName}
+                        onClick={function () {
+                            props.setSelectedAnimal(animal);
+                        }}>
+
                         <img src={imagePath} alt={animal.name} />
                         <p className="paragrafNoMargin animalName">{animal.name}</p>
                         <p className="paragrafNoMargin animalLatinName">{animal.latinName}</p>

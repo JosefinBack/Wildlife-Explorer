@@ -1,9 +1,9 @@
 "use strict";
 
-import { useState, useEffect } from 'react';
-import { getAnimalData } from './services/api.js';
+import { useState } from 'react';
 import Header from './components/Header.jsx';
 import MenySection from './components/Meny.jsx';
+import { getAnimalData } from './services/api.js';
 import AnimalCard from './components/AnimalCard.jsx';
 import AnimalsGrid from './components/ContentGrid.jsx';
 import animalNames from './data/animalNames.js';
@@ -13,9 +13,12 @@ import Footer from './components/Footer.jsx';
 function App() {
 
   // STATES
-  const [animals, setAnimals] = useState([]);
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [searchText, setSearchText] = useState("");
+  const [selectedAnimal, setSelectedAnimal] = useState(null);
+  const [animalDetails, setAnimalDetails] = useState(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState(null);
 
   // FUNCTIONS
   function filterAnimals(category) {
@@ -36,9 +39,6 @@ function App() {
     return filteredAnimals;
   }
 
-
-
-
   function searchAnimals(animals, searchText) {
     let searchedAnimals = [];
     searchText = searchText.toLowerCase().trim();
@@ -51,22 +51,36 @@ function App() {
     return searchedAnimals;
   }
 
+  async function selectAnimal(animal) {
 
-  //Hämta information från api:erna
-  // useEffect(function effectUse() {
-  //   getMoreAnimals();
-  // }, [])
+    setSelectedAnimal(animal);
+    setAnimalDetails(null);
+    setError(null);
+    setLoading(true);
+
+    try {
+      setSelectedAnimal(animal)
+      let data = await getAnimalData(animal.latinName);
+      setAnimalDetails(data);
+    } catch (error) {
 
 
-  // FUNCTION CALLS
+    } finally {
+
+
+    }
+  }
+
+
   let visibleAnimals = filterAnimals(selectedCategory);
   visibleAnimals = searchAnimals(visibleAnimals, searchText);
 
-  return (
-    <div>
-      <Header />
-      <main>
 
+  let content;
+
+  if (selectedAnimal === null) {
+    content = (
+      <>
         <MenySection
           setSelectedCategory={setSelectedCategory}
           selectedCategory={selectedCategory}
@@ -75,23 +89,33 @@ function App() {
           setSearchText={setSearchText}
         />
 
-        <AnimalsGrid animals={visibleAnimals} />
+        <AnimalsGrid
+          animals={visibleAnimals}
+          setSelectedAnimal={setSelectedAnimal}
+        />
+      </>
+    );
+  } else {
+    content = (
+      <div>
+        <h2>{selectedAnimal.name}</h2>
+        <p>{selectedAnimal.latinName}</p>
 
-        {animals.map(function (animal) {
-          return (
-            <AnimalCard
-              key={animal.id}
-              name={animal.name}
-              latinName={animal.latinName}
-              image={animal.image}
-              category={animal.category}
-              conservationStatusName={animal.conservationStatusName}
-              conservationStatus={animal.conservationStatus}
-              description={animal.description}
-            />
-          );
-        })}
+        <button onClick={function () {
+          setSelectedAnimal(null);
+        }}>
+          Back to animals
+        </button>
+      </div>
+    );
+  }
 
+
+  return (
+    <div>
+      <Header />
+      <main>
+        {content}
         <Footer />
       </main>
     </div>
