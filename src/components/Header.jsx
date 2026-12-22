@@ -2,8 +2,11 @@
 
 function Header() {
     return (
-        <header>
-            <h1>Min header</h1>
+        <header className="hero">
+            <div className="heroContent">
+                <h1>Wildlife Atlas</h1>
+                <p>An encyclopedia of the animal kingdom</p>
+            </div>
         </header>
     )
 }
