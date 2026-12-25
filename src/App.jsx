@@ -117,18 +117,26 @@ function App() {
           conservationStatusName={animalDetails.conservationStatusName}
           conservationStatus={animalDetails.conservationStatus}
           description={animalDetails.description}
+          imageAttribution={animalDetails.imageAttribution}
+          imageLicense={animalDetails.imageLicense}
+          wikipediaURL={animalDetails.wikipediaURL}
+          extraPhotos={animalDetails.extraPhotos}
         />
       );
     }
 
     content = (
       <div>
-        <button onClick={function () {
-          setSelectedAnimal(null);
-        }}
-          disabled={loading}>
-          Back to animals
-        </button>
+        <div className="buttonDIV">
+          <button
+            className="backButton"
+            onClick={function () {
+              setSelectedAnimal(null);
+            }}
+            disabled={loading}>
+            Back to animals
+          </button>
+        </div>
 
         {animalContent}
       </div>

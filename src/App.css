@@ -1,15 +1,15 @@
 :root {
-  /* Color palette */
-  --dark-brown: #594638;
-  --caramel: #B58B60;
-  --sand: #D8C3A5;
-  --light-sand: #F5EBDD;
-  --cream: #FFFCF6;
-  --muted-brown: #796956;
+  /* Colors */
+    --dark-brown: #594638;
+    --caramel: #B58B60;
+    --sand: #D8C3A5;
+    --light-sand: #F5EBDD;
+    --cream: #FFFCF6;
+    --muted-brown: #796956;
 
-  /* Typography */
-  --font-heading: 'Playfair Display', Georgia, serif;
-  --font-body: 'Lato', Arial, sans-serif;
+    /* Typography */
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'Lato', Arial, sans-serif;
 }
 
 .animalName {
@@ -25,6 +25,80 @@
     font-style: italic;
     color: var(--muted-brown);
 }
+
+.animalCard {
+    background-color: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: 12px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.animalCardHeader {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.animalInfoDesign {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--muted-brown);
+    margin: 0 0 10px;
+}
+
+.animalCardHeader h2 {
+    font-family: var(--font-heading);
+    font-size: 42px;
+    color: var(--dark-brown);
+    margin: 0;
+}
+
+.animalCardContent {
+    display: flex;
+    gap: 40px;
+    margin-top: 70px;
+}
+
+.animalImageSection img {
+    width: 100%;
+    width: 500px;
+    height: auto;
+    border-radius: 10px;
+} 
+
+.animalInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    background-color: var(--light-sand);
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.animalDescription h3 {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    color: var(--dark-brown);
+    margin: 40px 0 15px;
+}
+
+.animalDescription p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--dark-brown);
+    white-space: pre-line;
+    margin: 0;
+}
+
+
 body {
   margin: 0px;
   font-family: var(--font-body);
@@ -45,36 +119,72 @@ button, input {
     padding-top: 20px;
 }
 
-.gridMain {
-  width: 90%;
-  max-width: 1200px;
-  margin: 60px auto;
+.buttonDIV {
+    max-width: 1200px;
+    width: 90%;
+    padding: 12px 24px;
+    margin: 20px auto;
+}
 
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+.backButton {
+    background-color: var(--dark-brown);
+    color: var(--cream);
+    border: 1px solid var(--dark-brown);
+    border-radius: 6px;
+    padding: 12px 24px;
+    margin: 25px 0px;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.backButton:hover {
+    background-color: var(--muted-brown);
+}
+
+.conservationStatus p {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: capitalize;
+    margin: 0;
+}
+
+.gridMain {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 
 .gridAnimal {
-  background-color: var(--cream);
-  border: 1px solid var(--sand);
-  border-radius: 10px;
-  padding: 10px;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  cursor: pointer;
+    background-color: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
 }
 
 .gridAnimal img {
-  width: 100%;
-  height: 230px;
-  object-fit: cover;
-  border-radius: 10px;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
 }
 
 h1, h2, h3, h4 {
     font-family: var(--font-heading);
+}
+
+h3 {
+    margin: 10px 0px;
 }
 
 .hero {
@@ -82,9 +192,7 @@ h1, h2, h3, h4 {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     min-height: 500px;
-
     display: flex;
     justify-content: center;
     align-items: center;
@@ -161,6 +269,23 @@ h1, h2, h3, h4 {
 .paragrafNoMargin {
   margin: 2px;
 }
+
+.photoCredit {
+    font-size: 11px;
+    line-height: 1.5;
+    color: var(--muted-brown);
+    margin-top: 8px;
+}
+
+.photoCredit a {
+    color: var(--muted-brown);
+    margin: 0 4px;
+}
+
+.photoCredit a:hover {
+    color: var(--dark-brown);
+}
+
 
 #searchAnimal {
     background-color: var(--cream);

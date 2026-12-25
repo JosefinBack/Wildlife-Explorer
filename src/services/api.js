@@ -18,7 +18,6 @@ async function getAnimal(searchText) {
     }
 
     let animal = resultCode.results[0];
-
     return animal;
 }
 
@@ -43,19 +42,16 @@ async function getWikipedia(searchText) {
     }
 
     let resultCode = await result.json();
-
     let animalInfo = resultCode.query?.pages?.[0];
 
     if (!animalInfo || animalInfo.missing) {
         throw new Error("Could not find animal on Wikipedia");
     }
-
     return animalInfo;
 }
 
 
 export async function getAnimalData(searchText) {
-
     let animal = await getAnimal(searchText);
     let wikiURL = animal.wikipedia_url;
 
@@ -65,6 +61,14 @@ export async function getAnimalData(searchText) {
 
     let wikiTitle = decodeURIComponent(wikiURL.split("/").pop());
     let wikiInfo = await getWikipedia(wikiTitle);
+    let extraPhotos = [];
+
+    try {
+        extraPhotos = await getCommonsPhotos(animal.name);
+
+    } catch (error) {
+        console.warn("Could not load additional photos:", error.message);
+    }
 
     let animalData = {
         id: animal.id,
@@ -77,27 +81,66 @@ export async function getAnimalData(searchText) {
         conservationStatus: animal.conservation_status?.status ?? "unknown",
         conservationStatusName: animal.conservation_status?.status_name ?? "unknown",
         wikipediaURL: wikiURL,
-        description: wikiInfo?.extract ?? "No description available."
+        description: wikiInfo?.extract ?? "No description available.",
+        extraPhotos: extraPhotos
     };
 
     return animalData;
 }
 
+async function getCommonsPhotos(searchText) {
+    let baseURL = "https://commons.wikimedia.org/w/api.php";
 
-export async function getAnimalPhotos(searchText) {
-    let animal = await getAnimal(searchText);
-
-    let baseURL = "https://api.inaturalist.org/v1/observations";
-
-    let fullURL = `${baseURL}?taxon_id=${animal.id}&photos=true&photo_license=cc0,cc-by,cc-by-sa&quality_grade=research&per_page=10`;
+    let fullURL = `${baseURL}?action=query&generator=search&gsrsearch=${encodeURIComponent(searchText + " filetype:bitmap")}&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cextmetadata%7Cmime&iiurlwidth=800&format=json&formatversion=2&origin=*`;
 
     let result = await fetch(fullURL);
 
     if (!result.ok) {
-        throw new Error("Failed to fetch animal photos");
+        throw new Error("Failed to fetch images from Wikimedia Commons");
     }
 
     let resultCode = await result.json();
+    let pages = resultCode.query?.pages ?? [];
+    let photos = [];
 
-    return resultCode.results;
+    pages.sort(function (a, b) {
+        return a.index - b.index;
+    });
+
+    for (let i = 0; i < pages.length; i++) {
+        let photo = pages[i].imageinfo?.[0];
+
+        if (!photo || !photo.thumburl) {
+            continue;
+        }
+
+        let metadata = photo.extmetadata;
+        let artistHTML = metadata?.Artist?.value ?? "";
+        let license = metadata?.LicenseShortName?.value ?? "";
+        let licenseURL = metadata?.LicenseUrl?.value ?? "";
+
+        if (!artistHTML || !license || !licenseURL) {
+            continue;
+        }
+
+        let parser = new DOMParser();
+        let artistDocument = parser.parseFromString(artistHTML, "text/html");
+        let artist = artistDocument.body.textContent.trim();
+
+        photos.push({
+            id: pages[i].pageid,
+            title: pages[i].title,
+            image: photo.thumburl,
+            artist: artist,
+            license: license,
+            licenseURL: licenseURL,
+            sourceURL: photo.descriptionurl
+        });
+
+        if (photos.length === 2) {
+            break;
+        }
+    }
+    return photos;
 }
+
