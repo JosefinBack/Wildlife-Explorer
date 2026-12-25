@@ -18,7 +18,7 @@ function AnimalsGrid(props) {
                 return (
                     <div className="gridAnimal" key={animal.latinName}
                         onClick={function () {
-                            props.setSelectedAnimal(animal);
+                            props.selectAnimal(animal);
                         }}>
 
                         <img src={imagePath} alt={animal.name} />

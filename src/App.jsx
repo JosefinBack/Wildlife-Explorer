@@ -51,22 +51,22 @@ function App() {
     return searchedAnimals;
   }
 
-  async function selectAnimal(animal) {
 
+  async function selectAnimal(animal) {
     setSelectedAnimal(animal);
     setAnimalDetails(null);
     setError(null);
     setLoading(true);
 
     try {
-      setSelectedAnimal(animal)
       let data = await getAnimalData(animal.latinName);
       setAnimalDetails(data);
-    } catch (error) {
 
+    } catch (error) {
+      setError(error.message);
 
     } finally {
-
+      setLoading(false);
 
     }
   }
@@ -80,7 +80,7 @@ function App() {
 
   if (selectedAnimal === null) {
     content = (
-      <>
+      <div>
         <MenySection
           setSelectedCategory={setSelectedCategory}
           selectedCategory={selectedCategory}
@@ -91,21 +91,46 @@ function App() {
 
         <AnimalsGrid
           animals={visibleAnimals}
-          setSelectedAnimal={setSelectedAnimal}
+          selectAnimal={selectAnimal}
         />
-      </>
+      </div>
     );
+
   } else {
+
+    // Show info about choosen animal
+    let animalContent;
+
+    if (loading) {
+      animalContent = <p>Loading animal information...</p>;
+
+    } else if (error !== null) {
+      animalContent = <p>{error}</p>;
+
+    } else if (animalDetails !== null) {
+      animalContent = (
+        <AnimalCard
+          name={animalDetails.name}
+          latinName={animalDetails.latinName}
+          category={animalDetails.category}
+          image={animalDetails.image}
+          conservationStatusName={animalDetails.conservationStatusName}
+          conservationStatus={animalDetails.conservationStatus}
+          description={animalDetails.description}
+        />
+      );
+    }
+
     content = (
       <div>
-        <h2>{selectedAnimal.name}</h2>
-        <p>{selectedAnimal.latinName}</p>
-
         <button onClick={function () {
           setSelectedAnimal(null);
-        }}>
+        }}
+          disabled={loading}>
           Back to animals
         </button>
+
+        {animalContent}
       </div>
     );
   }
