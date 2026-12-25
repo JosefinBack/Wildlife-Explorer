@@ -6,9 +6,7 @@ Base URL: https://api.inaturalist.org/v1/taxa
 - Retrieve animal species information.
 - Retrieve common and scientific names.
 - Retrieve animal categories
-- Retrieve conservation status.
-- Retrieve the main animal image
-- Retrieve image attribution and licence information.
+- Retrieve conservation status
 - Retrieve the URL of the corresponding Wikipedia article.
 
 

@@ -1,3 +1,7 @@
+/* ========================================
+   Variables
+   ======================================== */
+
 :root {
   /* Colors */
     --dark-brown: #594638;
@@ -12,171 +16,15 @@
     --font-body: 'Lato', Arial, sans-serif;
 }
 
-.animalName {
-    font-family: var(--font-heading);
-    font-size: 22px;
-    font-weight: 600;
-    color: var(--dark-brown);
-}
-
-.animalLatinName {
-    font-family: var(--font-body);
-    font-size: 14px;
-    font-style: italic;
-    color: var(--muted-brown);
-}
-
-.animalCard {
-    background-color: var(--cream);
-    border: 1px solid var(--sand);
-    border-radius: 12px;
-    width: 90%;
-    max-width: 1200px;
-    margin: 30px auto;
-    padding: 40px;
-    box-sizing: border-box;
-}
-
-.animalCardHeader {
-    text-align: center;
-    margin-bottom: 35px;
-}
-
-.animalInfoDesign {
-    font-family: var(--font-body);
-    font-size: 13px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    color: var(--muted-brown);
-    margin: 0 0 10px;
-}
-
-.animalCardHeader h2 {
-    font-family: var(--font-heading);
-    font-size: 42px;
-    color: var(--dark-brown);
-    margin: 0;
-}
-
-.animalCardContent {
-    display: flex;
-    gap: 40px;
-    margin-top: 70px;
-}
-
-.animalImageSection img {
-    width: 100%;
-    width: 500px;
-    height: auto;
-    border-radius: 10px;
-} 
-
-.animalInfo {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-
-    background-color: var(--light-sand);
-    border: 1px solid var(--sand);
-    border-radius: 8px;
-    padding: 20px;
-}
-
-.animalDescription h3 {
-    font-family: var(--font-heading);
-    font-size: 24px;
-    color: var(--dark-brown);
-    margin: 40px 0 15px;
-}
-
-.animalDescription p {
-    font-size: 16px;
-    line-height: 1.8;
-    color: var(--dark-brown);
-    white-space: pre-line;
-    margin: 0;
-}
-
+/* ========================================
+   Global styles
+   ======================================== */
 
 body {
-  margin: 0px;
-  font-family: var(--font-body);
-  background-color: var(--light-sand);
-  color: var(--dark-brown);
-}
-
-button, input {
+    margin: 0px;
     font-family: var(--font-body);
-}
-
-.bottomMenySection {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    padding-top: 20px;
-}
-
-.buttonDIV {
-    max-width: 1200px;
-    width: 90%;
-    padding: 12px 24px;
-    margin: 20px auto;
-}
-
-.backButton {
-    background-color: var(--dark-brown);
-    color: var(--cream);
-    border: 1px solid var(--dark-brown);
-    border-radius: 6px;
-    padding: 12px 24px;
-    margin: 25px 0px;
-    font-family: var(--font-body);
-    font-size: 15px;
-    font-weight: 700;
-    cursor: pointer;
-}
-
-.backButton:hover {
-    background-color: var(--muted-brown);
-}
-
-.conservationStatus p {
-    font-family: var(--font-heading);
-    font-size: 16px;
-    font-weight: 600;
-    text-transform: capitalize;
-    margin: 0;
-}
-
-.gridMain {
-    width: 90%;
-    max-width: 1200px;
-    margin: 60px auto;
-
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
-
-.gridAnimal {
-    background-color: var(--cream);
-    border: 1px solid var(--sand);
-    border-radius: 10px;
-    padding: 10px;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    cursor: pointer;
-}
-
-.gridAnimal img {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-    border-radius: 10px;
+    background-color: var(--light-sand);
+    color: var(--dark-brown);
 }
 
 h1, h2, h3, h4 {
@@ -186,6 +34,18 @@ h1, h2, h3, h4 {
 h3 {
     margin: 10px 0px;
 }
+
+button, input {
+    font-family: var(--font-body);
+}
+
+.paragrafNoMargin {
+  margin: 2px;
+}
+
+/* ========================================
+   Header
+   ======================================== */
 
 .hero {
     background-image: url('/images/header.png');
@@ -218,6 +78,10 @@ h3 {
     font-size: 18px;
     margin: 10px 0 0;
 }
+
+/* ========================================
+   Meny
+   ======================================== */
 
 .MenySection {
     background-color: var(--sand);
@@ -266,26 +130,14 @@ h3 {
     outline-offset: 3px;
 }
 
-.paragrafNoMargin {
-  margin: 2px;
+.bottomMenySection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 20px;
 }
-
-.photoCredit {
-    font-size: 11px;
-    line-height: 1.5;
-    color: var(--muted-brown);
-    margin-top: 8px;
-}
-
-.photoCredit a {
-    color: var(--muted-brown);
-    margin: 0 4px;
-}
-
-.photoCredit a:hover {
-    color: var(--dark-brown);
-}
-
 
 #searchAnimal {
     background-color: var(--cream);
@@ -309,5 +161,377 @@ h3 {
     outline-offset: 2px;
 }
 
+/* ========================================
+   ContentGrid
+   ======================================== */
+
+.gridMain {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.gridAnimal {
+    background-color: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.gridAnimalNames {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.gridAnimal img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.animalName {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--dark-brown);
+}
+
+.animalLatinName {
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-style: italic;
+    color: var(--muted-brown);
+}
+
+/* ========================================
+   AnimalCard
+   ======================================== */
+
+.animalCard {
+    background-color: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: 12px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.animalCardHeader {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.animalCardHeader h2 {
+    font-family: var(--font-heading);
+    font-size: 42px;
+    color: var(--dark-brown);
+    margin: 0;
+}
+
+.animalCardContent {
+    display: flex;
+    gap: 40px;
+    margin-top: 70px;
+}
+
+.animalImageSection img {
+    width: 100%;
+    width: 500px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.animalInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    background-color: var(--light-sand);
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.animalInfoDesign {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--muted-brown);
+    margin: 0 0 10px;
+}
+
+.animalDescription h3 {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    color: var(--dark-brown);
+    margin: 40px 0 15px;
+}
+
+.animalDescription p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--dark-brown);
+    white-space: pre-line;
+    margin: 0;
+}
+
+.descriptionSource {
+    font-size: 12px;
+    color: var(--muted-brown);
+    margin-top: 20px;
+}
+
+.descriptionSource a {
+    color: var(--muted-brown);
+}
+
+.descriptionSource p {
+    font-size: 12px;
+    font-style: italic;
+}
+
+/* ========================================
+   Conservation status
+   ======================================== */
+
+.conservationStatus p {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: capitalize;
+    margin: 0;
+}
+
+.statusName {
+    color: var(--status-color, var(--muted-brown));
+}
+
+.conservationScale {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.conservationLevel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.conservationColor {
+    width: 100%;
+    height: 12px;
+    border-radius: 3px;
+    background-color: var(--status-color);
+}
+
+.conservationCode {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: var(--sand);
+    color: var(--dark-brown);
+}
+
+.activeStatus {
+    background-color: var(--status-color);
+    color: white;
+    outline: 2px solid var(--status-color);
+    outline-offset: 3px;
+}
+
+.conservationLabels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--muted-brown);
+    margin-top: 15px;
+}
+
+.status-lc {
+    --status-color: #53845D;
+}
+
+.status-nt {
+    --status-color: #91A35B;
+}
+
+.status-vu {
+    --status-color: #D5AE42;
+}
+
+.status-en {
+    --status-color: #B34432;
+}
+
+.status-cr {
+    --status-color: #852B32;
+}
+
+.status-ew {
+    --status-color: #796478;
+}
+
+.status-ex {
+    --status-color: #38352F;
+}
+
+.conservationStatus .statusUnavailable {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--muted-brown);
+    text-transform: none;
+    margin-top: 5px;
+}
+
+/* ========================================
+   Photo credits
+   ======================================== */
+
+.photoCredit {
+    font-size: 11px;
+    line-height: 1.5;
+    color: var(--muted-brown);
+    margin-top: 8px;
+}
+
+.photoCredit a {
+    color: var(--muted-brown);
+    margin: 0 4px;
+}
+
+.photoCredit a:hover {
+    color: var(--dark-brown);
+}
+
+/* ========================================
+   Navigation
+   ======================================== */
+
+.buttonDIV {
+    max-width: 1200px;
+    width: 90%;
+    padding: 12px 24px;
+    margin: 20px auto;
+}
+
+.backButton {
+    background-color: var(--dark-brown);
+    color: var(--cream);
+    border: 1px solid var(--dark-brown);
+    border-radius: 6px;
+    padding: 12px 24px;
+    margin: 25px 0px;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.backButton:hover {
+    background-color: var(--muted-brown);
+}
+
+/* ========================================
+   Footer
+   ======================================== */
 
 
+.footer {
+    background-color: var(--dark-brown);
+    color: var(--cream);
+    text-align: center;
+    padding: 40px 20px 20px;
+    margin-top: 60px;
+}
+
+.footerHeader h2 {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.footerHeader p {
+    color: var(--sand);
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.footerSources {
+    margin: 25px 0;
+}
+
+.footerSources p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.footerLinks {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footerLinks a {
+    color: var(--sand);
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footerLinks a:hover {
+    color: var(--cream);
+    text-decoration: underline;
+}
+
+.footerBottom {
+    border-top: 1px solid var(--muted-brown);
+    padding-top: 20px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.footerBottom p {
+    color: var(--sand);
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+
+/* ========================================
+   Photo credits
+   ======================================== */
+
+.specialPhotoCredit {
+    font-size: 10px;
+    color: var(--muted-brown);
+    text-align: center;
+}
+
+.specialPhotoCredit a {
+    color: var(--muted-brown);
+}

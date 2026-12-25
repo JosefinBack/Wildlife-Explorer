@@ -1,9 +1,23 @@
 "use strict";
 
+import PhotoCredit from "./PhotoCredit.jsx";
+
 function AnimalCard(props) {
 
+    const conservationLevels = [
+        { code: "lc", name: "Least Concern" },
+        { code: "nt", name: "Near Threatened" },
+        { code: "vu", name: "Vulnerable" },
+        { code: "en", name: "Endangered" },
+        { code: "cr", name: "Critically Endangered" },
+        { code: "ew", name: "Extinct in the Wild" },
+        { code: "ex", name: "Extinct" }
+    ];
+
+    let currentStatus = props.conservationStatus?.toLowerCase() ?? "unknown";
+
     function splitDescription(description) {
-        let sentences = description.split(". ");
+        let sentences = description.trim().split(". ");
         let paragraphs = [];
 
         for (let i = 0; i < sentences.length; i += 5) {
@@ -28,12 +42,16 @@ function AnimalCard(props) {
             <div className="animalCardContent">
 
                 <div className="animalImageSection">
-
                     <figure className="animalPhoto">
                         <img src={props.image} alt={props.name} />
 
                         <figcaption className="photoCredit">
-                            {props.imageAttribution} · {props.imageLicense}
+                            <PhotoCredit latinName={props.latinName} />
+
+                            <a href={`${import.meta.env.BASE_URL}imageCredits.txt`}
+                                target="_blank">
+                                Photo credits
+                            </a>
                         </figcaption>
                     </figure>
 
@@ -87,17 +105,71 @@ function AnimalCard(props) {
 
                         <div className="conservationStatus">
                             <h3>Conservation status</h3>
-                            <p>{props.conservationStatusName}</p>
+
+                            <p className={`statusName status-${currentStatus}`}>
+                                {props.conservationStatusName}
+                            </p>
+
+                            {currentStatus === "unknown" && (
+                                <p className="statusUnavailable">
+                                    Conservation status is not available from the API.
+                                </p>
+                            )}
+
+                            <div className="conservationScale">
+
+                                {conservationLevels.map(function (level) {
+
+                                    let statusClass = "conservationCode";
+
+                                    if (level.code === currentStatus) {
+                                        statusClass += " activeStatus";
+                                    }
+
+                                    return (
+                                        <div
+                                            className={`conservationLevel status-${level.code}`}
+                                            key={level.code}
+                                            title={level.name}
+                                        >
+                                            <div className="conservationColor"></div>
+
+                                            <div className={statusClass}>
+                                                {level.code.toUpperCase()}
+                                            </div>
+                                        </div>
+                                    );
+                                })}
+
+                            </div>
+
+                            <div className="conservationLabels">
+                                <span>Lower risk</span>
+                                <span>Extinction</span>
+                            </div>
                         </div>
                     </div>
 
                     <div className="animalDescription">
-                        <h3>About the speices</h3>
+                        <h3>About the species</h3>
                         {splitDescription(props.description).map(function (paragraph, index) {
                             return (
                                 <p key={index}>{paragraph}</p>
                             );
                         })}
+
+                        <div className="descriptionSource">
+                            Source: <a href={props.wikipediaURL} target="_blank">
+                                Wikipedia
+                            </a>
+                            {" · "}
+                            <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+                                target="_blank">
+                                CC BY-SA 4.0
+                            </a>
+                            <p>Text formatting has been modified.</p>
+                        </div>
+
                     </div>
 
                 </div>

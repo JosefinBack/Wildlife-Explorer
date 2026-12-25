@@ -21,6 +21,7 @@ function App() {
   const [error, setError] = useState(null);
 
   // FUNCTIONS
+
   function filterAnimals(category) {
     let filteredAnimals = [];
 
@@ -108,17 +109,19 @@ function App() {
       animalContent = <p>{error}</p>;
 
     } else if (animalDetails !== null) {
+
+      let imageName = selectedAnimal.name.toLowerCase().replaceAll(" ", "-");
+      let imagePath = `${import.meta.env.BASE_URL}images/${imageName}.jpg`;
+
       animalContent = (
         <AnimalCard
           name={animalDetails.name}
           latinName={animalDetails.latinName}
           category={animalDetails.category}
-          image={animalDetails.image}
+          image={imagePath}
           conservationStatusName={animalDetails.conservationStatusName}
           conservationStatus={animalDetails.conservationStatus}
           description={animalDetails.description}
-          imageAttribution={animalDetails.imageAttribution}
-          imageLicense={animalDetails.imageLicense}
           wikipediaURL={animalDetails.wikipediaURL}
           extraPhotos={animalDetails.extraPhotos}
         />

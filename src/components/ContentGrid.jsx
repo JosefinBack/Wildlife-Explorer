@@ -1,5 +1,7 @@
 "use strict";
 
+import PhotoCredit from "./PhotoCredit.jsx";
+
 function AnimalsGrid(props) {
 
     let sortedAnimals = [...props.animals];
@@ -22,8 +24,12 @@ function AnimalsGrid(props) {
                         }}>
 
                         <img src={imagePath} alt={animal.name} />
-                        <p className="paragrafNoMargin animalName">{animal.name}</p>
-                        <p className="paragrafNoMargin animalLatinName">{animal.latinName}</p>
+
+                        <div className="gridAnimalNames">
+                            <p className="paragrafNoMargin animalName">{animal.name}</p>
+                            <p className="paragrafNoMargin animalLatinName">{animal.latinName}</p>
+                            <PhotoCredit latinName={animal.latinName} />
+                        </div>
                     </div>
                 );
             })}

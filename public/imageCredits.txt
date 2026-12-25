@@ -1,8 +1,13 @@
-    WILDLIFE EXPLORER — IMAGE CREDITS
+    WILDLIFE ATLAS — IMAGE CREDITS
     Verified against Wikimedia Commons on 22 December 2026.
     38 images — complete catalog.
 
-    For CC BY-SA images, provide visible attribution and license links, indicate any changes, and license adaptations accordingly. Image modifications have not been verified; update this record if images are cropped or otherwise edited.
+    Image modifications:
+    The original photographs have not been edited.
+    Local filenames have been changed for consistency.
+    Images may be resized or visually cropped using CSS
+    for presentation purposes.
+    All images retain their respective original licenses.
 
     ----------------------------------------
     Animal: Black Rhinoceros
@@ -263,7 +268,7 @@ License: CC BY 4.0
 Source: Wikimedia Commons
 Source URL: https://commons.wikimedia.org/wiki/File:Common_Ostrich_Struthio_camelus_immature_or_molting_male_at_tourist_farm,_Curacao_8877.jpg
 License URL: https://creativecommons.org/licenses/by/4.0/
-Notes: Recommended download size: 1280 x 847 pixels. Actual modifications to be confirmed.
+Notes: Recommended download size: 1280 x 847 pixels.
 
 ----------------------------------------
 Animal: Secretarybird
@@ -344,7 +349,7 @@ Source: Wikimedia Commons
 Source URL: https://commons.wikimedia.org/wiki/File:110_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg
 License URL: https://creativecommons.org/licenses/by-sa/4.0/
 Attribution requested next to image: © Giles Laurent, gileslaurent.com, License CC BY-SA
-Notes: Quality image. Any local modifications remain to be documented.
+Notes: Quality image.
 
 ----------------------------------------
 Animal: Komodo Dragon
@@ -356,7 +361,7 @@ License: CC BY-SA 4.0
 Source: Wikimedia Commons
 Source URL: https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis)_4.jpg
 License URL: https://creativecommons.org/licenses/by-sa/4.0/
-Notes: Quality image. Any local modifications remain to be documented.
+Notes: Quality image.
 
 ----------------------------------------
 Animal: Green Sea Turtle
@@ -368,7 +373,7 @@ License: CC BY-SA 4.0 (selected from available licenses)
 Source: Wikimedia Commons
 Source URL: https://commons.wikimedia.org/wiki/File:Total_internal_reflection_of_Chelonia_mydas.jpg
 License URL: https://creativecommons.org/licenses/by-sa/4.0/
-Notes: Featured picture; Picture of the Year 2008 finalist. Any local modifications remain to be documented.
+Notes: Featured picture; Picture of the Year 2008 finalist. 
 
 ----------------------------------------
 Animal: Saltwater Crocodile
@@ -380,7 +385,7 @@ License: CC BY-SA 2.0
 Source: Wikimedia Commons (imported from Flickr)
 Source URL: https://commons.wikimedia.org/wiki/File:Saltwater_Crocodile_(Crocodylus_porosus)_(10106331165).jpg
 License URL: https://creativecommons.org/licenses/by-sa/2.0/
-Notes: Flickr license reviewed on 6 June 2015. Any local modifications remain to be documented.
+Notes: Flickr license reviewed on 6 June 2015. 
 
 ----------------------------------------
 Animal: Panther Chameleon
@@ -392,7 +397,7 @@ License: CC BY-SA 4.0
 Source: Wikimedia Commons
 Source URL: https://commons.wikimedia.org/wiki/File:Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg
 License URL: https://creativecommons.org/licenses/by-sa/4.0/
-Notes: Featured picture; Quality image; Valued image. Any local modifications remain to be documented.
+Notes: Featured picture; Quality image; Valued image.
 
 ----------------------------------------
 Animal: Aldabra Giant Tortoise
@@ -404,7 +409,6 @@ License: CC BY-SA 4.0
 Source: Wikimedia Commons
 Source URL: https://commons.wikimedia.org/wiki/File:Aldabra_giant_tortoise_%28Aldabrachelys_gigantea%29_-_Alibel_Tortoise_Park_-_Mahe_-_Seychelles_-_06.jpg
 License URL: https://creativecommons.org/licenses/by-sa/4.0/
-Notes: Any local modifications remain to be documented.
 
 ----------------------------------------
 Animal: Axolotl
@@ -416,7 +420,7 @@ License: CC BY-SA 4.0
 Source: Wikimedia Commons
 Source URL: https://commons.wikimedia.org/wiki/File:Axolotl_ambystoma_mexicanum_anfibio_ASAG.jpg
 License URL: https://creativecommons.org/licenses/by-sa/4.0/
-Notes: Any local modifications remain to be documented.
+
 
 ----------------------------------------
 Animal: Golden Poison Frog
@@ -428,7 +432,7 @@ License: CC BY 2.0
 Source: Wikimedia Commons (imported from Flickr)
 Source URL: https://commons.wikimedia.org/wiki/File:Golden_Poison_dart_frog_Phyllobates_terribilis.jpg
 License URL: https://creativecommons.org/licenses/by/2.0/
-Notes: Flickr license reviewed on 20 April 2011. Any local modifications remain to be documented.
+Notes: Flickr license reviewed on 20 April 2011. 
 
 ----------------------------------------
 Animal: Red-eyed Tree Frog
@@ -440,4 +444,4 @@ License: CC0 1.0
 Source: Wikimedia Commons
 Source URL: https://commons.wikimedia.org/wiki/File:Red-eyed_tree_frog_in_Costa_Rica_01.jpg
 License URL: https://creativecommons.org/publicdomain/zero/1.0/
-Notes: Quality image. Attribution not required under CC0. Any local modifications remain to be documented.
+Notes: Quality image. Attribution not required under CC0
